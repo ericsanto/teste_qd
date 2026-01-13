@@ -235,8 +235,8 @@ Script SQL responsável por:
 ### 0. Clonar o repositório
 
 ```bash
-git clone https://github.com/seu-usuario/seu-repositorio.git
-cd seu-repositorio
+git clone https://github.com/ericsanto/teste_qd
+cd teste_qd
 ```
 
 Substitua a URL acima pelo endereço real do repositório.
